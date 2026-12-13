@@ -1,8 +1,10 @@
 # restless-go
 
-Go client for the [Restless protocol](https://github.com/GeltraxGT/restless):
+Go client for the [Restless Protocol](https://github.com/GeltraxGT/restless) by GeltraxGT:
 subscribe to state, receive diffs, write with idempotent actions.
 No REST, no cache, no polling.
+
+> **Restless Protocol by GeltraxGT.** Not affiliated with ReadMe's Restless (restless.ai).
 
 Implemented from `SPEC.md` + `docs/languages/go.md` alone (the stranger
 test) — not ported from the TypeScript client. One dependency:
